@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StoryNest — every story takes you somewhere. Discover original short fiction across every genre.">
+  <title>StoryNest — Every story takes you somewhere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="navHost"></div>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow">A home for short fiction</span>
+        <h1 id="heroTitle"></h1>
+        <p>Original short stories across nine genres — romance to horror, fantasy to life itself. Brew something warm, settle in, and let a complete story carry you somewhere new in under ten minutes.</p>
+        <div class="hero-cta" id="heroCta"></div>
+      </div>
+      <div class="hero-art reveal" id="heroArt"></div>
+    </div>
+  </section>
+
+  <!-- Featured -->
+  <section class="section" id="featured">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Editor's picks</span>
+        <h2>Featured Stories</h2>
+        <p>Hand-picked tales our editors couldn't put down — start with these.</p>
+      </div>
+      <div class="cards-grid" id="featuredGrid"></div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="section section-soft" id="categories">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Find your mood</span>
+        <h2>Browse by Category</h2>
+        <p>Nine doors, nine kinds of somewhere. Choose one and walk through.</p>
+      </div>
+      <div class="cat-grid" id="catGrid"></div>
+    </div>
+  </section>
+
+  <!-- Popular -->
+  <section class="section" id="popular">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Most loved</span>
+        <h2>Popular Stories</h2>
+        <p>What the whole nest is reading right now.</p>
+      </div>
+      <div class="cards-grid" id="popularGrid"></div>
+    </div>
+  </section>
+
+  <!-- Recently added -->
+  <section class="section section-soft" id="recent">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Fresh ink</span>
+        <h2>Recently Added</h2>
+        <p>The newest arrivals to the nest.</p>
+      </div>
+      <div class="cards-grid" id="recentGrid"></div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="section" id="newsletter">
+    <div class="container">
+      <div class="newsletter reveal">
+        <span class="eyebrow">The Sunday Letter</span>
+        <h2>One story in your inbox, every week</h2>
+        <p>No noise, no spoilers — just a short story worth slowing down for, delivered with a warm recommendation.</p>
+        <form class="nl-form" id="nlForm" novalidate>
+          <input type="email" name="email" placeholder="you@example.com" aria-label="Email address" required>
+          <button class="btn btn-primary" type="submit">Subscribe</button>
+        </form>
+        <p class="nl-msg" id="nlMsg" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About us</span>
+        <h2>Every story takes you somewhere</h2>
+        <p style="max-width:640px">StoryNest began with a simple belief: a complete story — a real beginning, a middle that matters, an ending that lands — is one of the few things left that can hold a person's full attention. We publish original short fiction from emerging writers, designed for the reading life: ten quiet minutes, a comfortable screen, and a story that stays with you on the walk home. No accounts, no paywalls, no cliffhangers. Just the nest, the light, and the page.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<div id="footerHost"></div>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

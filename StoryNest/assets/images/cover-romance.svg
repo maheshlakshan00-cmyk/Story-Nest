@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#7f1d33"/><stop offset="1" stop-color="#7f1d33" stop-opacity="0.82"/>
+</linearGradient></defs>
+<rect width="600" height="800" fill="url(#g)"/>
+<circle cx="283" cy="646" r="89" fill="none" stroke="#e56b6f" stroke-opacity="0.18" stroke-width="2"/><circle cx="173" cy="418" r="97" fill="none" stroke="#e56b6f" stroke-opacity="0.18" stroke-width="2"/><circle cx="525" cy="680" r="94" fill="none" stroke="#e56b6f" stroke-opacity="0.18" stroke-width="2"/><circle cx="107" cy="660" r="21" fill="none" stroke="#e56b6f" stroke-opacity="0.18" stroke-width="2"/><circle cx="520" cy="305" r="90" fill="none" stroke="#e56b6f" stroke-opacity="0.18" stroke-width="2"/><circle cx="279" cy="236" r="80" fill="none" stroke="#e56b6f" stroke-opacity="0.18" stroke-width="2"/>
+<path d="M300 470 c-90 -80 -160 -140 -160 -215 a85 85 0 0 1 160 -38 a85 85 0 0 1 160 38 c0 75 -70 135 -160 215z" fill="#e56b6f" fill-opacity="0.85"/>
+<text x="300" y="735" text-anchor="middle" font-family="Georgia, serif" font-size="26" letter-spacing="6" fill="#e56b6f" fill-opacity="0.9">ROMANCE</text>
+</svg>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StoryNest — every story takes you somewhere. Discover original short fiction across every genre.">
+  <title>My Bookmarks — StoryNest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="bookmarks">
+<a class="skip-link" href="#main">Skip to content</a>
+<div id="navHost"></div>
+
+<main id="main" class="container">
+  <section class="page-hero">
+    <span class="eyebrow">Saved for later</span>
+    <h1>My Bookmarks</h1>
+    <p>Your personally curated shelf — saved right here in your browser.</p>
+  </section>
+
+  <div class="bm-empty" id="bmEmpty" style="display:none">
+    <h2>No bookmarks yet</h2>
+    <p>Tap the bookmark icon on any story and it will wait for you here.</p>
+    <a class="btn btn-primary" href="stories.html">Find a story to save</a>
+  </div>
+
+  <div class="cards-grid" id="bmGrid"></div>
+  <div style="height:3rem"></div>
+</main>
+<div id="footerHost"></div>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
